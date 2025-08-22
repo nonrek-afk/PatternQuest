@@ -1,0 +1,51 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Starter",
+      "goldMs": 12000,
+      "silverMs": 20000,
+      "pattern": [
+        { "angle": 0, "length": 150 },
+        { "angle": 90, "length": 120 },
+        { "angle": 45, "length": 100 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Cross Walk",
+      "goldMs": 15000,
+      "silverMs": 23000,
+      "pattern": [
+        { "angle": 0, "length": 160 },
+        { "angle": 90, "length": 160 },
+        { "angle": 180, "length": 160 },
+        { "angle": 270, "length": 160 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ZigZag",
+      "goldMs": 18000,
+      "silverMs": 28000,
+      "pattern": [
+        { "angle": 30, "length": 130 },
+        { "angle": -30, "length": 130 },
+        { "angle": 30, "length": 130 },
+        { "angle": -30, "length": 130 }
+      ]
+    }
+  ],
+  "autogen": {
+    "fromId": 4,
+    "toId": 100,
+    "seedStart": 1037,
+    "seedStep": 37,
+    "segmentsStart": 3,
+    "segmentsEvery": 5,
+    "segmentsCap": 20,
+    "goldBaseMs": 12000,
+    "goldStepMs": 300,
+    "silverDeltaMs": 6000
+  }
+}

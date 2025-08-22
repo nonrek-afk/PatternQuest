@@ -1,0 +1,66 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+    <g transform="translate(600,200)">
+        <rect x="-520" y="-150" width="380" height="30" transform="rotate(-12)" fill="#7C3AED"/>
+        <rect x="240" y="110" width="300" height="22" transform="rotate(15)" fill="#F59E0B"/>
+    </g>
+
+    <g transform="translate(110,120) scale(1)">
+        <g transform="translate(0,0)">
+            <rect x="0" y="0" width="36" height="160" rx="18" fill="#EF4444"/>
+            <path d="M36,0 h70 a50,50 0 0 1 0,100 h-70 z" fill="#EF4444"/>
+        </g>
+        <g transform="translate(130,0)">
+            <polygon points="50,0 0,160 100,160" fill="#F59E0B"/>
+            <rect x="22" y="78" width="56" height="18" rx="9" fill="#F59E0B"/>
+        </g>
+        <g transform="translate(270,0)">
+            <rect x="0" y="0" width="120" height="26" rx="13" fill="#7C3AED"/>
+            <rect x="47" y="0" width="26" height="160" rx="13" fill="#7C3AED"/>
+        </g>
+        <g transform="translate(420,0)">
+            <rect x="0" y="0" width="120" height="26" rx="13" fill="#111827"/>
+            <rect x="47" y="0" width="26" height="160" rx="13" fill="#111827"/>
+        </g>
+        <g transform="translate(570,0)">
+            <rect x="0" y="0" width="28" height="160" rx="14" fill="#EF4444"/>
+            <rect x="0" y="0" width="110" height="24" rx="12" fill="#EF4444"/>
+            <rect x="0" y="68" width="90" height="24" rx="12" fill="#EF4444"/>
+            <rect x="0" y="136" width="110" height="24" rx="12" fill="#EF4444"/>
+        </g>
+        <g transform="translate(720,0)">
+            <rect x="0" y="0" width="28" height="160" rx="14" fill="#F59E0B"/>
+            <path d="M28,0 h60 a50,50 0 0 1 0,100 h-60 z" fill="#F59E0B"/>
+            <polygon points="56,96 120,160 90,160 40,108" fill="#F59E0B"/>
+        </g>
+        <g transform="translate(880,0)">
+            <rect x="0" y="0" width="28" height="160" rx="14" fill="#7C3AED"/>
+            <rect x="92" y="0" width="28" height="160" rx="14" fill="#7C3AED"/>
+            <polygon points="20,0 48,0 100,160 72,160" fill="#7C3AED"/>
+        </g>
+    </g>
+
+    <g transform="translate(220,290)">
+        <g transform="translate(0,0)">
+            <circle cx="50" cy="50" r="39" fill="none" stroke="#111827" stroke-width="22"/>
+            <rect x="78" y="78" width="44" height="18" rx="9" transform="rotate(45 78 78)" fill="#111827"/>
+        </g>
+        <g transform="translate(140,0)">
+            <rect x="0" y="0" width="24" height="90" rx="12" fill="#EF4444"/>
+            <rect x="76" y="0" width="24" height="90" rx="12" fill="#EF4444"/>
+            <rect x="0" y="66" width="100" height="24" rx="12" fill="#EF4444"/>
+        </g>
+        <g transform="translate(280,0)">
+            <rect x="0" y="0" width="24" height="90" rx="12" fill="#F59E0B"/>
+            <rect x="0" y="0" width="92" height="20" rx="10" fill="#F59E0B"/>
+            <rect x="0" y="35" width="72" height="20" rx="10" fill="#F59E0B"/>
+            <rect x="0" y="70" width="92" height="20" rx="10" fill="#F59E0B"/>
+        </g>
+        <g transform="translate(410,0)">
+            <path d="M92,18 C70,0 22,6 22,28 c0,20 22,24 42,28 s38,8 38,26 c0,20-30,30-58,30 c-22,0-40-6-54-18 l18-16 c10,8 22,12 36,12 c18,0 30-4 30-10 c0-8-12-10-28-14 c-26-6-52-12-52-38 c0-22 28-40 66-40 c22,0 42,6 56,18 z" fill="#7C3AED"/>
+        </g>
+        <g transform="translate(560,0)">
+            <rect x="0" y="0" width="120" height="20" rx="10" fill="#111827"/>
+            <rect x="50" y="0" width="20" height="90" rx="10" fill="#111827"/>
+        </g>
+    </g>
+</svg>
